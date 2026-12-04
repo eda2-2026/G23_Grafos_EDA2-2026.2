@@ -1,10 +1,7 @@
-# MEAJUDAIUNB
-<<<<<<< HEAD
+# MEAJUDAIFCTE
 ![Descrição da imagem](https://raw.githubusercontent.com/eda2-2026/G23_Grafos_EDA2-2026.2/refs/heads/main/assets/unb.png)
-=======
->>>>>>> e328e8f (adicionando o projeto)
 
-![Logo da Universidade de Brasília](G23_Grafos_EDA2-2026.2/assets/unb.png)
+
 
 ## Aluno
 
@@ -15,7 +12,7 @@
 
 ## Sobre o Projeto
 
-O **MEAJUDAIUNB** é uma plataforma desenvolvida com o objetivo de conectar estudantes da Universidade de Brasília (UnB) que possuem dúvidas em disciplinas específicas a colegas que dominam determinados conteúdos.
+O **MEAJUDAIFCTE** é uma plataforma desenvolvida com o objetivo de conectar estudantes da Universidade de Brasília (UnB) que possuem dúvidas em disciplinas específicas a colegas que dominam determinados conteúdos.
 
 A aplicação utiliza conceitos de **Teoria dos Grafos** para representar e explorar as relações entre disciplinas, professores, dúvidas e estudantes ajudantes, facilitando a identificação de possíveis conexões entre quem precisa de ajuda e quem pode oferecê-la.
 
@@ -23,7 +20,7 @@ O projeto busca incentivar a colaboração acadêmica, o compartilhamento de con
 
 ## Acesso à Plataforma
 
-**Site hospedado no Vercel:**
+**Site hospedado:**
 
 [INSIRA AQUI O LINK DO SITE HOSPEDADO]
 
