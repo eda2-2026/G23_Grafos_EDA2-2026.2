@@ -1,0 +1,32 @@
+# Variaveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Banco de dados SQLite gerado pela aplicacao
+data/*.db
+data/*.db-*
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

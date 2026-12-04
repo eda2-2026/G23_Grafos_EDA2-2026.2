@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>meajudaifcte</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header>
+ <div class="topo">
+  <div class="marca"><span class="logo">FCTE</span><div><h1>meajudaifcte</h1><p>Ajuda entre estudantes · UnB Gama · 2026.2</p></div></div>
+  <button id="abrirDuvida" class="btn-topo">Nova dúvida</button>
+ </div>
+ <div class="hero"><h2>Travou em uma matéria? Peça ajuda sem se identificar.</h2><div class="stats" id="stats"></div></div>
+</header>
+<nav>
+ <a href="#mural" data-aba="mural">Mural de dúvidas</a>
+ <a href="#rede" data-aba="rede">Rede</a>
+ <a href="#disciplinas" data-aba="disciplinas">Disciplinas e professores</a>
+ <a href="#avisos" data-aba="avisos">Avisos por e-mail</a>
+</nav>
+<div id="avisoEmail" class="faixa" hidden>Envio de e-mail ainda não configurado neste servidor: os avisos não serão entregues. Administrador: copie <b>.env.example</b> para <b>.env</b>, preencha e rode <b>python testar_email.py seu@email.com</b> (veja o README).</div>
+<main>
+ <section id="aba-mural">
+  <div class="card barra-filtro">
+   <div class="filtro-topo">
+    <div class="combo" id="cFiltro"><input placeholder="Filtrar por disciplina" autocomplete="off"><button class="limpa" type="button" hidden>Limpar</button><div class="combo-list" hidden></div></div>
+    <span id="contaMural" class="sub"></span>
+   </div>
+   <div id="chips" class="chips"></div>
+  </div>
+  <div id="mural" class="mural"></div>
+ </section>
+
+ <section id="aba-rede" hidden>
+  <div class="card">
+   <h2>Rede de dúvidas</h2>
+   <p class="sub">A cada dúvida publicada, a rede cresce: a dúvida liga-se à disciplina, a disciplina aos professores que a ministram e aos ajudantes cadastrados. É por esses caminhos que o sistema encontra quem pode ajudar. Arraste os nós e clique para ver detalhes.</p>
+   <div class="legenda"><i class="n-disc"></i>Disciplina <i class="n-doc"></i>Professor <i class="n-duv"></i>Dúvida <i class="n-sub"></i>Ajudante anônimo</div>
+   <div class="rede-box"><canvas id="rede"></canvas><div id="redeVazia" class="vazio" hidden>A rede começa a se formar quando alguém publicar a primeira dúvida.</div></div>
+   <div id="redeInfo" class="info">Clique em um nó para ver detalhes.</div>
+  </div>
+ </section>
+
+ <section id="aba-disciplinas" hidden>
+  <div class="card">
+   <input id="buscaDisc" placeholder="Buscar por código, disciplina ou professor">
+   <div class="linha filtros">
+    <label class="chk"><input type="checkbox" id="soVagas"> Só com vagas</label>
+    <select id="ordem"><option value="cod">Ordenar: código</option><option value="nota">Ordenar: melhor avaliadas</option><option value="vagas">Ordenar: mais vagas livres</option></select>
+    <span id="contaDisc" class="sub"></span>
+   </div>
+  </div>
+  <div id="listaDiscCards"></div>
+ </section>
+
+ <section id="aba-avisos" hidden>
+  <div class="card">
+   <h2>Receber pedidos de ajuda por e-mail</h2>
+   <p class="sub">Pode ajudar em alguma disciplina? Escolha-a e receba um aviso quando alguém publicar uma dúvida nela. Quem pede ajuda continua anônimo e você responde pelo site. Todo e-mail traz um link de cancelamento.</p>
+   <input id="aEmail" type="email" placeholder="seu@email.com">
+   <input id="aBusca" placeholder="Filtrar disciplinas">
+   <div id="aLista" class="checks"></div>
+   <label class="chk"><input type="checkbox" id="aRel"> Avisar também de disciplinas do mesmo professor</label>
+   <button id="btnAvisos">Ativar avisos</button>
+  </div>
+ </section>
+</main>
+
+<dialog id="dlgDuvida"><form method="dialog" onsubmit="return false">
+ <h2>Nova dúvida</h2>
+ <p class="sub">Anônimo: ninguém vê seu nome, e-mail ou matrícula.</p>
+ <label>Disciplina</label>
+ <div class="combo" id="cNova"><input placeholder="Digite o código ou o nome" autocomplete="off"><div class="combo-list" hidden></div></div>
+ <label>Sua dúvida</label><textarea id="dTexto" maxlength="1000" placeholder="Explique onde você travou"></textarea>
+ <label>E-mail para ser avisado das respostas <span class="opc">opcional · nunca é exibido</span></label>
+ <input id="dEmail" type="email" placeholder="seu@email.com">
+ <div class="linha"><button id="btnDuvida" type="button">Publicar no mural</button><button type="button" class="leve" id="fechaDuvida">Cancelar</button></div>
+</form></dialog>
+<div id="toast"></div>
+<script src="/static/app.js"></script></body></html>
