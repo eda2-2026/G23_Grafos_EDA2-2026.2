@@ -22,7 +22,7 @@ O projeto busca incentivar a colaboração acadêmica, o compartilhamento de con
 
 **Site hospedado:**
 
-[INSIRA AQUI O LINK DO SITE HOSPEDADO]
+[https://meajudaifcte-production.up.railway.app/#disciplinas]
 
 
 
