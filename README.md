@@ -1,5 +1,5 @@
 # MEAJUDAIFCTE
-![Descrição da imagem](https://raw.githubusercontent.com/eda2-2026/G23_Grafos_EDA2-2026.2/refs/heads/main/assets/unb.png)
+![Descrição da imagem](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-aNJfBzmDgOqALEDjRVHeTJDqjgwwl0m1HaY29I4-Ew&s=10)
 
 
 
