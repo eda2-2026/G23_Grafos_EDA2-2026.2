@@ -65,15 +65,12 @@ As conexões entre os nós são representadas pelas seguintes arestas:
 Essa modelagem permite visualizar as relações acadêmicas e identificar conexões relevantes para o processo de aprendizagem colaborativa.
 
 
-
-## Vídeo Demonstrativo
-
 ## Vídeo demonstrativo
 <p align="center">
 
 <a href="https://youtu.be/QOoVn4xzPQg">
   <img 
-    src="https://img.youtube.com/vi/QOoVn4xzPQg/maxresdefault.jpg"
+    src="https://img.youtube.com/vi/QOoVn4xzPQg/hqdefault.jpg"
     width="700"
     alt="Demonstração do projeto"
   >
@@ -81,6 +78,6 @@ Essa modelagem permite visualizar as relações acadêmicas e identificar conex�
 
 <br>
 
----
+
 
 **Projeto desenvolvido para a disciplina de Estrutura de Dados 2 (EDA2) – Universidade de Brasília (UnB).**
