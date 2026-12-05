@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>meajudaifcte · Ajuda entre estudantes da FCTE</title>
+<link rel="icon" type="image/svg+xml" href="/static/icone.svg">
+<meta name="theme-color" content="#061a33">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+<style>
+:root{--az:#0b3a6b;--vd:#00a859;--vd2:#008a49;--bg:#eef3f9;--card:#fff;--tx:#14233a;--mut:#62748b;--bd:#dbe5f1;--er:#c62828;--sh:0 1px 2px rgba(11,58,107,.06),0 10px 28px rgba(11,58,107,.08)}
+@media(prefers-color-scheme:dark){:root{--az:#8dbdf3;--vd:#2bd47d;--vd2:#18b564;--bg:#0b1420;--card:#131f2e;--tx:#e8eff7;--mut:#93a6bb;--bd:#223347;--er:#ff8a80;--sh:0 10px 30px rgba(0,0,0,.35)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.6 "Plus Jakarta Sans",system-ui,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.i{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em;flex:none}
+header{background:rgba(7,29,56,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.1);position:sticky;top:0;z-index:20}
+.bar{max-width:1080px;margin:auto;display:flex;align-items:center;gap:14px;padding:10px 16px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:11px;color:#fff;font-weight:800;font-size:19px;text-decoration:none;letter-spacing:-.01em}
+.marca img{width:38px;height:38px;border-radius:10px}.marca small{display:block;font-weight:500;font-size:11px;color:#a9c3e3;margin-top:-3px;letter-spacing:0}
+nav{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap;background:rgba(255,255,255,.07);padding:4px;border-radius:999px}
+nav a{display:flex;align-items:center;gap:7px;color:#cfe0f5;text-decoration:none;padding:7px 14px;border-radius:999px;font-weight:600;font-size:13.5px;transition:.2s}
+nav a:hover{color:#fff;background:rgba(255,255,255,.1)}nav a.on{background:linear-gradient(135deg,#00a859,#008a49);color:#fff;box-shadow:0 4px 12px rgba(0,168,89,.4)}
+@media(max-width:700px){nav a span{display:none}nav a{padding:9px 13px}}
+.hero{position:relative;overflow:hidden;color:#fff;padding:56px 16px 96px;background:radial-gradient(800px 380px at 88% -10%,rgba(0,168,89,.5),transparent 60%),radial-gradient(700px 480px at 0% 110%,rgba(60,140,230,.4),transparent 60%),linear-gradient(135deg,#061a33,#0b3a6b)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(#000,transparent 85%);-webkit-mask-image:linear-gradient(#000,transparent 85%)}
+.hero .in{position:relative;max-width:1080px;margin:auto;display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center}
+@media(max-width:780px){.hero .in{grid-template-columns:1fr}.deco{display:none}}
+.chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:5px 13px;border-radius:999px;font-size:12px;font-weight:600;margin-bottom:16px}
+.hero h1{margin:0 0 12px;font-size:clamp(28px,5vw,44px);line-height:1.1;letter-spacing:-.03em;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#5dffa6,#8fd0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{margin:0 0 22px;max-width:560px;color:#d3e3f6;font-size:16.5px}
+.deco{width:100%;max-width:330px;justify-self:center;filter:drop-shadow(0 16px 40px rgba(0,0,0,.35))}
+.deco .n{animation:fl 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.deco .n:nth-of-type(2n){animation-delay:-2s}.deco .n:nth-of-type(3n){animation-delay:-3.5s}
+.deco .l{stroke-dasharray:4 5;animation:dash 6s linear infinite}
+@keyframes fl{50%{transform:translateY(-7px)}}@keyframes dash{to{stroke-dashoffset:-90}}
+main{max-width:1080px;margin:-56px auto 40px;padding:0 16px;position:relative}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:24px}
+.stat{display:flex;align-items:center;gap:13px;background:var(--card);border-radius:18px;padding:14px 16px;box-shadow:var(--sh);border:1px solid var(--bd)}
+.stat .ib{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#0b3a6b,#2a76c4);color:#fff;font-size:20px}
+.stat b{display:block;font-size:24px;line-height:1.1;color:var(--tx)}.stat span{font-size:11.5px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:20px;box-shadow:var(--sh);margin-bottom:16px;animation:in .35s both}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.duv,.disc{transition:transform .2s,box-shadow .2s}.duv:hover,.disc:hover{transform:translateY(-2px)}
+h2{margin:0 0 4px;color:var(--tx);font-size:21px;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}h2 .i{color:var(--vd)}
+.sub{color:var(--mut);margin:0 0 14px;font-size:14px}.sub .i{color:var(--vd)}
+label{display:block;font-weight:600;font-size:13px;margin:12px 0 5px}
+input,select,textarea{width:100%;padding:11px 14px;border:1.5px solid var(--bd);border-radius:12px;background:var(--bg);color:var(--tx);font:inherit;transition:.15s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--vd);box-shadow:0 0 0 4px rgba(0,168,89,.15);background:var(--card)}
+textarea{min-height:100px;resize:vertical}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,var(--vd),var(--vd2));color:#fff;border:0;border-radius:12px;padding:11px 20px;font:inherit;font-weight:700;cursor:pointer;transition:.18s;text-decoration:none;box-shadow:0 6px 16px rgba(0,168,89,.28)}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(0,168,89,.35)}.btn:disabled{opacity:.6;cursor:wait;transform:none}
+.btn.ghost{background:transparent;color:var(--az);border:1.5px solid var(--bd);box-shadow:none}.btn.ghost:hover{border-color:var(--az);background:var(--bg)}
+.btn.er{background:transparent;color:var(--er);border:1.5px solid var(--er);box-shadow:none}.btn.sm{padding:7px 13px;font-size:13px;border-radius:10px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:640px){.row{grid-template-columns:1fr}}
+.tag{display:inline-block;background:#e0f5ea;color:#00692c;border-radius:999px;padding:2px 11px;font-size:12px;font-weight:700}
+.tag.az{background:#e3edf9;color:#0b3a6b}
+@media(prefers-color-scheme:dark){.tag{background:#15402b;color:#7be2a6}.tag.az{background:#1b3452;color:#a9cdf5}}
+.duv{border-left:5px solid var(--vd)}.duv p{margin:10px 0;white-space:pre-wrap;word-break:break-word;font-size:15.5px}
+.meta{color:var(--mut);font-size:12px}.acoes{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.resp{background:var(--bg);border-radius:12px;padding:10px 14px;margin-top:8px;font-size:14px;white-space:pre-wrap;word-break:break-word;border:1px solid var(--bd)}
+.resp i{display:block;font-style:normal;color:var(--vd);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.fresp{display:flex;gap:8px;margin-top:12px}.fresp input{flex:1}
+.vazio{text-align:center;color:var(--mut);padding:36px 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}.grid .card{margin:0}
+.disc h3{margin:6px 0 2px;font-size:16.5px;letter-spacing:-.01em;display:flex;align-items:center;gap:8px}.disc code{color:var(--vd);font-weight:800;font-size:13px;letter-spacing:.04em}
+.pn{font-weight:600}.pn .i{color:var(--az)}
+details{margin-top:12px;font-size:14px}summary{cursor:pointer;color:var(--az);font-weight:700}
+.turma{border-top:1px dashed var(--bd);padding:8px 0}.turma small{color:var(--mut)}
+.prof{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;border-top:1px solid var(--bd)}.prof:first-of-type{border-top:0}
+.est{color:#f0a500;letter-spacing:1px;white-space:nowrap}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.busca{display:flex;gap:10px;margin-bottom:16px;flex-wrap:wrap}.busca input,.busca select{flex:1;min-width:180px}
+.sec{display:none}.sec.on{display:block}
+dialog{border:0;border-radius:22px;padding:24px;max-width:460px;width:92%;background:var(--card);color:var(--tx);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+dialog::backdrop{background:rgba(3,15,30,.6);backdrop-filter:blur(3px)}
+.estrelas{display:flex;gap:6px;font-size:34px;cursor:pointer;user-select:none;line-height:1}.estrelas span{color:var(--bd);transition:.12s}.estrelas span:hover{transform:scale(1.15)}.estrelas span.on{color:#f0a500}
+.chk{display:flex;flex-wrap:wrap;gap:7px;max-height:180px;overflow:auto;border:1.5px solid var(--bd);border-radius:12px;padding:10px;background:var(--bg)}
+.chk label{margin:0;font-weight:600;display:flex;gap:7px;align-items:center;width:auto;font-size:13px;background:var(--card);border:1px solid var(--bd);border-radius:999px;padding:4px 12px;cursor:pointer}
+.chk input{width:auto}
+#cv{width:100%;height:500px;background:radial-gradient(circle at 50% 40%,var(--card),var(--bg));border-radius:14px;border:1px solid var(--bd);display:block;touch-action:none}
+.leg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;margin-top:12px;color:var(--mut)}.leg i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px}
+#toasts{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;gap:8px;z-index:99;width:min(92%,430px)}
+.toast{background:#0e2440;color:#fff;padding:12px 16px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.35);border-left:5px solid #2bd47d;animation:in .25s}.toast.er{border-color:#ff5a4f}
+footer{text-align:center;color:var(--mut);font-size:12.5px;padding:0 16px 34px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-msg" viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.6 7.1L3 21l1.9-5.4A8 8 0 1121 12z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4h6a3 3 0 013 3v13a2 2 0 00-2-2H4zM20 4h-6a3 3 0 00-3 3v13a2 2 0 012-2h7z"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0112 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 004 0"/></symbol>
+<symbol id="i-graph" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="8" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8 7l8 1M7 8l4 8M17 10l-4 6"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M5.6 5.6l3.9 3.9M14.5 14.5l3.9 3.9M18.4 5.6l-3.9 3.9M9.5 14.5l-3.9 3.9"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.4 6.8-6.1-3.4-6.1 3.4 1.4-6.8-5-4.7 6.8-.8z"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0113 0M16 4.5a3.5 3.5 0 010 7M18 14a6 6 0 013.5 6"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+</defs></svg>
+<header><div class="bar">
+  <a class="marca" href="#mural"><img src="/static/icone.svg" alt=""><span>meajudaifcte<small>Ajuda entre estudantes da FCTE</small></span></a>
+  <nav id="nav"><a href="#mural"><svg class="i"><use href="#i-msg"/></svg><span>Mural</span></a><a href="#disciplinas"><svg class="i"><use href="#i-book"/></svg><span>Disciplinas</span></a><a href="#professores"><svg class="i"><use href="#i-cap"/></svg><span>Professores</span></a><a href="#avisos"><svg class="i"><use href="#i-bell"/></svg><span>Avisos</span></a><a href="#grafo"><svg class="i"><use href="#i-graph"/></svg><span>Grafo</span></a></nav>
+</div></header>
+
+<div class="hero"><div class="in">
+  <div>
+    <span class="chip"><svg class="i"><use href="#i-graph"/></svg> Rede de apoio da FCTE · UnB Gama</span>
+    <h1>Travou numa matéria? <em>Alguém da FCTE pode te ajudar.</em></h1>
+    <p>Publique sua dúvida de forma anônima, receba respostas de colegas e avalie professores. Tudo conectado por um grafo de disciplinas, docentes e ajudantes.</p>
+    <a class="btn" href="#mural" onclick="setTimeout(()=>$('#texto').focus(),300)"><svg class="i"><use href="#i-send"/></svg> Fazer uma pergunta</a>
+  </div>
+  <svg class="deco" viewBox="0 0 300 300" aria-hidden="true">
+    <g stroke="#9fc2ea" stroke-width="2" fill="none" opacity=".7"><path class="l" d="M150 150L60 70M150 150L240 80M150 150L225 235M150 150L70 230M60 70L240 80M225 235L70 230"/></g>
+    <circle class="n" cx="60" cy="70" r="20" fill="#fff"/><circle class="n" cx="240" cy="80" r="16" fill="#fff"/><circle class="n" cx="225" cy="235" r="18" fill="#8fd0ff"/><circle class="n" cx="70" cy="230" r="16" fill="#fff"/>
+    <circle class="n" cx="150" cy="150" r="38" fill="#00c25a"/><path d="M134 151l11 11 21-23" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</div></div>
+
+<main>
+  <div class="stats" id="stats"></div>
+
+  <section class="sec" id="s-mural">
+    <div class="card">
+      <h2><svg class="i"><use href="#i-msg"/></svg> Nova dúvida</h2><p class="sub">Seu nome nunca aparece. O e-mail é opcional e serve só para te avisar das respostas.</p>
+      <label for="disc">Disciplina</label><select id="disc"><option value="">Carregando…</option></select>
+      <label for="texto">Sua dúvida</label><textarea id="texto" maxlength="1000" placeholder="Explique o que você já tentou e onde travou…"></textarea>
+      <div class="meta" id="cont">0/1000</div>
+      <label for="email">E-mail para avisos (opcional)</label><input id="email" type="email" placeholder="voce@email.com" autocomplete="email">
+      <p style="margin:14px 0 0"><button class="btn" id="enviar"><svg class="i"><use href="#i-send"/></svg> Publicar dúvida</button></p>
+    </div>
+    <div class="busca"><select id="fdisc"><option value="">Todas as disciplinas</option></select></div>
+    <div id="lista"></div>
+  </section>
+
+  <section class="sec" id="s-disciplinas">
+    <div class="busca"><input id="q" type="search" placeholder="Buscar disciplina, código ou professor…"></div>
+    <div class="grid" id="discs"></div>
+  </section>
+
+  <section class="sec" id="s-professores">
+    <div class="card"><h2><svg class="i"><use href="#i-cap"/></svg> Avaliar professores</h2><p class="sub"><svg class="i"><use href="#i-lock"/></svg> Avaliações 100% anônimas: nenhum nome ou e-mail fica ligado à nota. Ajude outros estudantes a escolherem turma.</p>
+      <input id="qp" type="search" placeholder="Buscar professor ou disciplina…"></div>
+    <div class="grid" id="profs"></div>
+  </section>
+
+  <section class="sec" id="s-avisos">
+    <div class="card">
+      <h2><svg class="i"><use href="#i-bell"/></svg> Quero ajudar</h2><p class="sub">Receba um e-mail quando alguém publicar uma dúvida nas disciplinas que você domina. Cancele quando quiser.</p>
+      <label for="aemail">Seu e-mail</label><input id="aemail" type="email" placeholder="voce@email.com">
+      <label>Disciplinas</label><div class="chk" id="achk"></div>
+      <label style="font-weight:500"><input type="checkbox" id="arel" style="width:auto"> Avisar também de disciplinas do mesmo professor</label>
+      <p style="margin:14px 0 0"><button class="btn" id="assinar">Ativar avisos</button></p>
+    </div>
+  </section>
+
+  <section class="sec" id="s-grafo">
+    <div class="card"><h2><svg class="i"><use href="#i-graph"/></svg> Grafo da rede</h2><p class="sub">Disciplinas, docentes, dúvidas e ajudantes (anônimos) que estão ativos agora. Arraste os nós.</p>
+      <canvas id="cv"></canvas>
+      <div class="leg"><span><i style="background:#003366"></i>Disciplina</span><span><i style="background:#8a63d2"></i>Docente</span><span><i style="background:#e8890c"></i>Dúvida</span><span><i style="background:#00963f"></i>Ajudante</span><span id="gi"></span></div>
+    </div>
+  </section>
+</main>
+<footer>Projeto de Estrutura de Dados 2 · UnB Gama · meajudaifcte<span id="dbinfo"></span></footer>
+
+<dialog id="dlg"><h2 id="dt">Avaliar</h2><p class="sub" id="ds"></p><p class="meta" style="margin:-6px 0 10px"><svg class="i"><use href="#i-lock"/></svg> Anônima: sua nota não é ligada ao seu nome nem ao seu e-mail.</p>
+  <div class="estrelas" id="est"></div>
+  <label for="dc">Comentário (opcional)</label><textarea id="dc" maxlength="500" style="min-height:70px"></textarea>
+  <label for="de">E-mail para receber avisos de dúvidas (opcional, não fica ligado à nota)</label><input id="de" type="email">
+  <div id="dh" style="margin-top:10px"></div>
+  <p style="display:flex;gap:8px;justify-content:flex-end;margin:14px 0 0"><button class="btn ghost" id="dx">Fechar</button><button class="btn" id="dok">Enviar avaliação</button></p>
+</dialog>
+<div id="toasts"></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const ic=n=>`<svg class="i"><use href="#i-${n}"/></svg>`;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let DISC=[];
+async function api(url,metodo='GET',corpo){
+  let r;
+  try{r=await fetch(url,{method:metodo,headers:{'Content-Type':'application/json'},body:corpo===undefined?undefined:JSON.stringify(corpo)})}
+  catch{throw new Error('Sem conexão com o servidor. Tente de novo.')}
+  let j={};try{j=await r.json()}catch{}
+  if(!r.ok)throw new Error(j.erro||('Erro '+r.status));
+  return j;
+}
+function toast(m,er){const t=document.createElement('div');t.className='toast'+(er?' er':'');t.textContent=m;$('#toasts').append(t);setTimeout(()=>t.remove(),er?6000:4000)}
+// tokens para apagar as próprias dúvidas (guardados só neste navegador)
+const meus={get(){try{return JSON.parse(localStorage.getItem('meus')||'{}')}catch{return{}}},
+  set(id,t){try{const o=this.get();o[id]=t;localStorage.setItem('meus',JSON.stringify(o))}catch{}},
+  del(id){try{const o=this.get();delete o[id];localStorage.setItem('meus',JSON.stringify(o))}catch{}}};
+async function agir(btn,fn){if(btn.disabled)return;const t=btn.innerHTML;btn.disabled=true;btn.textContent='Aguarde…';
+  try{await fn()}catch(e){toast(e.message,true)}finally{btn.disabled=false;btn.innerHTML=t}}
+
+/* ---------- navegação ---------- */
+function rota(){const h=(location.hash||'#mural').slice(1);const id=['mural','disciplinas','professores','avisos','grafo'].includes(h)?h:'mural';
+  document.querySelectorAll('.sec').forEach(s=>s.classList.toggle('on',s.id==='s-'+id));
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+id));
+  if(id==='grafo')carregarGrafo();if(id==='mural')mural()}
+addEventListener('hashchange',rota);
+
+/* ---------- estatísticas ---------- */
+async function stats(){try{const s=await api('/api/stats');
+  $('#stats').innerHTML=[['disciplinas','Disciplinas','book'],['turmas','Turmas','users'],['duvidas','Dúvidas','msg'],['avaliacoes','Avaliações','star']].map(([k,n,i])=>`<div class="stat"><div class="ib">${ic(i)}</div><div><b>${s[k]}</b><span>${n}</span></div></div>`).join('')}catch{}}
+
+/* ---------- mural ---------- */
+const ago=s=>s||'';
+async function mural(){
+  const cod=$('#fdisc').value;
+  let ds;try{ds=await api('/api/duvidas'+(cod?'?disciplina='+encodeURIComponent(cod):''))}catch(e){return toast(e.message,true)}
+  const mine=meus.get();
+  $('#lista').innerHTML=ds.length?ds.map(d=>`<article class="card duv" id="d${d.id}">
+    <span class="tag">${esc(d.disciplina)}</span> <span class="tag az">${esc(d.nome_disciplina)}</span> <span class="meta">· ${esc(d.criado)}</span>
+    <p>${esc(d.texto)}</p>
+    ${d.respostas.map(r=>`<div class="resp"><i>Resposta · ${esc(r.criado)}</i>${esc(r.texto)}</div>`).join('')}
+    <div class="fresp"><input maxlength="1000" placeholder="Escreva uma resposta…" data-r="${d.id}"><button class="btn sm" data-resp="${d.id}">Responder</button></div>
+    <div class="acoes"><button class="btn ghost sm" data-ajuda="${d.id}">${ic('help')} Posso ajudar${d.ajudantes?` (${d.ajudantes})`:''}</button>
+    ${mine[d.id]?`<button class="btn er sm" data-apagar="${d.id}">${ic('trash')} Apagar minha dúvida</button>`:''}</div></article>`).join('')
+    :'<div class="card vazio">Nenhuma dúvida por aqui ainda. Seja o primeiro a perguntar!</div>';
+}
+$('#lista').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.resp){const id=b.dataset.resp,i=document.querySelector(`[data-r="${id}"]`);
+    agir(b,async()=>{await api(`/api/duvidas/${id}/respostas`,'POST',{texto:i.value});toast('Resposta enviada!');await mural()})}
+  if(b.dataset.ajuda)agir(b,async()=>{await api(`/api/duvidas/${b.dataset.ajuda}/ajudar`,'POST',{});toast('Obrigado! O autor foi avisado (se informou e-mail).');await mural()});
+  if(b.dataset.apagar){const id=b.dataset.apagar;if(!confirm('Apagar esta dúvida e todas as respostas?'))return;
+    agir(b,async()=>{try{await api(`/api/duvidas/${id}/apagar`,'POST',{token:meus.get()[id]||''})}
+      catch(err){if(/não existe|não pode/i.test(err.message)||err.message.includes('403')){meus.del(id)}throw err}
+      meus.del(id);toast('Dúvida apagada.');await mural();stats()})}
+});
+$('#lista').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.dataset.r)document.querySelector(`[data-resp="${e.target.dataset.r}"]`).click()});
+$('#fdisc').onchange=mural;
+$('#texto').oninput=e=>$('#cont').textContent=e.target.value.length+'/1000';
+$('#enviar').onclick=e=>agir(e.target,async()=>{
+  const j=await api('/api/duvidas','POST',{disciplina:$('#disc').value,texto:$('#texto').value,email:$('#email').value});
+  meus.set(j.id,j.token_apagar);
+  $('#texto').value='';$('#cont').textContent='0/1000';
+  toast('Dúvida publicada!'+(j.avisados?` ${j.avisados} possível(is) ajudante(s) avisado(s).`:''));
+  if(j.email_aviso)toast(j.email_aviso,true);
+  await mural();stats();
+});
+
+/* ---------- disciplinas ---------- */
+const estrelas=m=>m==null?'<span class="meta">sem notas</span>':`<span class="est">${'★'.repeat(Math.round(m))}${'☆'.repeat(5-Math.round(m))}</span> <span class="meta">${m}</span>`;
+function mostrarDiscs(){
+  const q=$('#q').value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const l=DISC.filter(d=>!q||norm(d.codigo+' '+d.nome+' '+d.docentes.join(' ')).includes(q));
+  $('#discs').innerHTML=l.length?l.map(d=>`<div class="card disc"><code>${esc(d.codigo)}</code><h3>${esc(d.nome)}</h3>
+    <div class="pills"><span class="tag">${d.duvidas} dúvida(s)</span><span class="tag az">${d.ajudantes} ajudante(s)</span></div>
+    ${d.docentes.map(p=>`<div class="prof"><span><span class="pn">${ic('cap')} ${esc(p)}</span><br>${estrelas(d.notas[p].media)} <span class="meta">(${d.notas[p].n})</span></span>
+      <button class="btn ghost sm" data-av="${esc(d.codigo)}" data-p="${esc(p)}">${ic('star')} Avaliar anonimamente</button></div>`).join('')}
+    <details><summary>${d.turmas.length} turma(s)</summary>${d.turmas.map(t=>`<div class="turma"><b>Turma ${esc(t.turma)}</b> · ${esc(t.horario.texto)}<br><small>${esc(t.docentes.join(', '))} · ${esc(t.local)} · ${t.ocupadas}/${t.vagas} vagas</small></div>`).join('')}</details>
+    <p style="margin:12px 0 0"><button class="btn sm" data-perg="${esc(d.codigo)}">Perguntar sobre esta</button></p></div>`).join('')
+    :'<div class="card vazio">Nada encontrado.</div>';
+}
+$('#q').oninput=mostrarDiscs;
+$('#discs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.perg){$('#disc').value=b.dataset.perg;location.hash='#mural';setTimeout(()=>$('#texto').focus(),300)}
+  if(b.dataset.av)abrirAvaliar(b.dataset.av,b.dataset.p)});
+
+/* ---------- professores ---------- */
+function mostrarProfs(){
+  const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),q=norm($('#qp').value);
+  const m={};DISC.forEach(d=>d.docentes.forEach(p=>{(m[p]=m[p]||{p,nota:d.notas[p],ds:[]}).ds.push(d)}));
+  const l=Object.values(m).filter(x=>!q||norm(x.p+' '+x.ds.map(d=>d.nome+d.codigo).join(' ')).includes(q))
+    .sort((a,b)=>(b.nota.media||0)-(a.nota.media||0)||b.nota.n-a.nota.n||a.p.localeCompare(b.p));
+  $('#profs').innerHTML=l.length?l.map(x=>`<div class="card disc"><h3>${ic('cap')} ${esc(x.p)}</h3>
+    <div>${estrelas(x.nota.media)} <span class="meta">(${x.nota.n} ${x.nota.n==1?'avaliação':'avaliações'})</span></div>
+    <div class="pills">${x.ds.map(d=>`<span class="tag az" title="${esc(d.nome)}">${esc(d.codigo)}</span>`).join('')}</div>
+    <button class="btn sm" data-av="" data-p="${esc(x.p)}">${ic('star')} Avaliar anonimamente</button></div>`).join(''):'<div class="card vazio">Nenhum professor encontrado.</div>';
+}
+$('#qp').oninput=mostrarProfs;
+$('#profs').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.dataset.p)abrirAvaliar(b.dataset.av,b.dataset.p)});
+
+/* ---------- avaliar professor ---------- */
+let av={cod:'',p:'',nota:0};
+$('#est').innerHTML=[1,2,3,4,5].map(n=>`<span data-n="${n}">★</span>`).join('');
+$('#est').onclick=e=>{const n=+e.target.dataset.n;if(!n)return;av.nota=n;document.querySelectorAll('#est span').forEach(s=>s.classList.toggle('on',+s.dataset.n<=n))};
+async function abrirAvaliar(cod,p){av={cod,p,nota:0};$('#dt').textContent=p;$('#ds').textContent=cod||'Todas as disciplinas dele(a)';$('#dc').value='';$('#de').value='';
+  document.querySelectorAll('#est span').forEach(s=>s.classList.remove('on'));$('#dh').innerHTML='';$('#dlg').showModal();
+  try{const l=await api('/api/avaliacoes?docente='+encodeURIComponent(p));
+    $('#dh').innerHTML=l.filter(x=>x.comentario).slice(0,3).map(x=>`<div class="resp"><i>${'★'.repeat(x.nota)} · ${esc(x.criado)}</i>${esc(x.comentario)}</div>`).join('')}catch{}}
+$('#dx').onclick=()=>$('#dlg').close();
+$('#dok').onclick=e=>agir(e.target,async()=>{
+  const j=await api('/api/avaliacoes','POST',{docente:av.p,disciplina:av.cod,nota:av.nota,comentario:$('#dc').value,email:$('#de').value});
+  $('#dlg').close();toast('Avaliação registrada. Obrigado!');if(j.email_aviso)toast(j.email_aviso,true);await carregarDiscs();stats()});
+
+/* ---------- avisos ---------- */
+$('#assinar').onclick=e=>agir(e.target,async()=>{
+  const discs=[...document.querySelectorAll('#achk input:checked')].map(i=>i.value);
+  const j=await api('/api/assinaturas','POST',{email:$('#aemail').value,disciplinas:discs,relacionadas:$('#arel').checked});
+  toast('Avisos ativados! Confira seu e-mail.');if(j.email_aviso)toast(j.email_aviso,true);await carregarDiscs()});
+
+/* ---------- carga inicial ---------- */
+async function carregarDiscs(){
+  try{DISC=await api('/api/disciplinas')}catch(e){return toast(e.message,true)}
+  const op=DISC.map(d=>`<option value="${esc(d.codigo)}">${esc(d.codigo)} — ${esc(d.nome)}</option>`).join('');
+  const sel=$('#disc').value;
+  $('#disc').innerHTML='<option value="">Escolha a disciplina…</option>'+op;$('#disc').value=sel;
+  if($('#fdisc').options.length<2)$('#fdisc').innerHTML='<option value="">Todas as disciplinas</option>'+op;
+  if(!$('#achk').children.length)$('#achk').innerHTML=DISC.map(d=>`<label><input type="checkbox" value="${esc(d.codigo)}">${esc(d.codigo)}</label>`).join('');
+  mostrarDiscs();mostrarProfs();
+}
+
+/* ---------- grafo (força simples em canvas) ---------- */
+const COR={disciplina:'#003366',docente:'#8a63d2',duvida:'#e8890c',assinante:'#00963f'};
+let anim=0;
+async function carregarGrafo(){
+  let g;try{g=await api('/api/grafo')}catch(e){return toast(e.message,true)}
+  const cv=$('#cv'),dpr=devicePixelRatio||1,W=cv.clientWidth,H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;
+  const x=cv.getContext('2d');x.scale(dpr,dpr);cancelAnimationFrame(anim);
+  const idx={};const ns=g.nos.map((n,i)=>(idx[n.id]=i,{...n,x:W/2+Math.cos(i)*W/3*Math.random(),y:H/2+Math.sin(i)*H/3*Math.random(),vx:0,vy:0}));
+  const es=g.arestas.map(a=>[idx[a.a],idx[a.b]]).filter(a=>a[0]!=null&&a[1]!=null);
+  $('#gi').textContent=`${ns.length} nós · ${es.length} arestas`;
+  if(!ns.length){x.fillStyle='#888';x.font='15px system-ui';x.textAlign='center';x.fillText('O grafo aparece quando houver dúvidas ou ajudantes.',W/2,H/2);return}
+  let drag=null,hover=null,t=0;
+  const r=n=>n.tipo==='disciplina'?13:n.tipo==='docente'?9:7;
+  function passo(){
+    for(let i=0;i<ns.length;i++)for(let j=i+1;j<ns.length;j++){const a=ns[i],b=ns[j];let dx=a.x-b.x,dy=a.y-b.y,d=Math.hypot(dx,dy)||1,f=900/(d*d);a.vx+=dx/d*f;a.vy+=dy/d*f;b.vx-=dx/d*f;b.vy-=dy/d*f}
+    es.forEach(([i,j])=>{const a=ns[i],b=ns[j];let dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,f=(d-70)*.02;a.vx+=dx/d*f;a.vy+=dy/d*f;b.vx-=dx/d*f;b.vy-=dy/d*f});
+    ns.forEach(n=>{n.vx+=(W/2-n.x)*.003;n.vy+=(H/2-n.y)*.003;if(n!==drag){n.x+=n.vx;n.y+=n.vy}n.vx*=.8;n.vy*=.8;n.x=Math.max(14,Math.min(W-14,n.x));n.y=Math.max(14,Math.min(H-14,n.y))})}
+  function desenhar(){x.clearRect(0,0,W,H);x.strokeStyle='rgba(120,140,165,.5)';x.lineWidth=1.2;
+    es.forEach(([i,j])=>{x.beginPath();x.moveTo(ns[i].x,ns[i].y);x.lineTo(ns[j].x,ns[j].y);x.stroke()});
+    ns.forEach(n=>{x.beginPath();x.arc(n.x,n.y,r(n),0,7);x.fillStyle=COR[n.tipo]||'#888';x.fill();if(n===hover){x.lineWidth=3;x.strokeStyle='#fff';x.stroke()}});
+    ns.filter(n=>n.tipo==='disciplina').forEach(n=>{x.fillStyle=getComputedStyle(document.body).color;x.font='11px system-ui';x.textAlign='center';x.fillText(n.id.slice(5),n.x,n.y-17)});
+    if(hover){const s=hover.nome.length>70?hover.nome.slice(0,70)+'…':hover.nome;x.font='13px system-ui';const w=x.measureText(s).width+16,px=Math.min(Math.max(hover.x-w/2,4),W-w-4),py=Math.max(hover.y-42,4);
+      x.fillStyle='#12263f';x.fillRect(px,py,w,24);x.fillStyle='#fff';x.textAlign='left';x.fillText(s,px+8,py+16)}}
+  function loop(){if(!document.body.contains(cv)||!$('#s-grafo').classList.contains('on'))return;if(t++<400||drag)passo();desenhar();anim=requestAnimationFrame(loop)}
+  const pos=e=>{const b=cv.getBoundingClientRect();return[e.clientX-b.left,e.clientY-b.top]};
+  const alvo=(px,py)=>ns.find(n=>Math.hypot(n.x-px,n.y-py)<=r(n)+4);
+  cv.onpointerdown=e=>{const[a,b]=pos(e);drag=alvo(a,b)||null;if(drag)cv.setPointerCapture(e.pointerId)};
+  cv.onpointermove=e=>{const[a,b]=pos(e);if(drag){drag.x=a;drag.y=b;t=0}hover=alvo(a,b)||null};
+  cv.onpointerup=()=>drag=null;
+  loop();
+}
+
+api('/api/db').then(j=>$('#dbinfo').textContent=' · Banco: '+j.tipo).catch(()=>{});
+(async()=>{rota();await carregarDiscs();stats();mural()})();
+</script>
+</body>
+</html>
