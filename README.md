@@ -64,13 +64,22 @@ As conexões entre os nós são representadas pelas seguintes arestas:
 
 Essa modelagem permite visualizar as relações acadêmicas e identificar conexões relevantes para o processo de aprendizagem colaborativa.
 
-## Imagens do Projeto
 
-<!-- Adicione aqui as imagens da interface da aplicação -->
 
 ## Vídeo Demonstrativo
 
-<!-- Adicione aqui o vídeo demonstrativo do projeto -->
+## Vídeo demonstrativo
+<p align="center">
+
+<a href="https://youtu.be/QOoVn4xzPQg">
+  <img 
+    src="https://img.youtube.com/vi/QOoVn4xzPQg/maxresdefault.jpg"
+    width="700"
+    alt="Demonstração do projeto"
+  >
+</a>
+
+<br>
 
 ---
 
