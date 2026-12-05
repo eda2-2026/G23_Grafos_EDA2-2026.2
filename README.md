@@ -22,7 +22,7 @@ O projeto busca incentivar a colaboração acadêmica, o compartilhamento de con
 
 **Site hospedado:**
 
-[https://meajudaifcte-production.up.railway.app/#disciplinas]
+[https://ajudaii.vercel.app/#mural]
 
 
 
